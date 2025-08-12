@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deploy Test App</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #fff;
+        }
+        .info-card {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border-left: 4px solid #4CAF50;
+        }
+        .endpoint {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            font-family: monospace;
+        }
+        .success {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .timestamp {
+            color: #FFD700;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Deploy Test Application</h1>
+        
+        <div class="info-card">
+            <h3>✅ Application Status</h3>
+            <p><strong>Hostname:</strong> <span class="success">{{ hostname }}</span></p>
+            <p><strong>Current Time:</strong> <span class="timestamp">{{ time }}</span></p>
+            <p><strong>Status:</strong> <span class="success">Running Successfully</span></p>
+        </div>
+
+        <div class="info-card">
+            <h3>🔗 Available Endpoints</h3>
+            <div class="endpoint">
+                <strong>GET /</strong> - This page (HTML)
+            </div>
+            <div class="endpoint">
+                <strong>GET /health</strong> - Health check (JSON)
+            </div>
+            <div class="endpoint">
+                <strong>GET /status</strong> - Application status (JSON)
+            </div>
+            <div class="endpoint">
+                <strong>GET /api/info</strong> - API information (JSON)
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h3>🧪 Testing Instructions</h3>
+            <p>Use these endpoints to verify your deployment:</p>
+            <ul>
+                <li>Check <code>/health</code> to ensure the app is running</li>
+                <li>Use <code>/status</code> to get deployment information</li>
+                <li>Test <code>/api/info</code> for API functionality</li>
+                <li>Verify the hostname matches your VPS</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
